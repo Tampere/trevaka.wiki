@@ -31,8 +31,8 @@ HTTP response status codes are used to indicate an error:
 
 | Request | Response |
 | ------- | -------- |
-| [json schema](../../tree/main/service/src/test/resources/titania/schema/titania-update-request-input.schema.json) | - |
-| [example](../../tree/main/service/src/test/resources/titania/titania-update-request-valid-example-data.json)      | `{"message": "OK"}` |
+| [json schema](../tree/main/service/src/test/resources/titania/schema/titania-update-request-input.schema.json) | - |
+| [example](../tree/main/service/src/test/resources/titania/titania-update-request-valid-example-data.json)      | `{"message": "OK"}` |
 
 Example (using local environment):
 
@@ -87,8 +87,8 @@ Example response body:
 
 | Request | Response |
 | ------- | -------- |
-| [json schema](../../tree/main/service/src/test/resources/titania/schema/titania-get-request-input.schema.json) | [json schema](../../tree/main/service/src/test/resources/titania/schema/titania-get-request-output.schema.json) |
-| [example](../../tree/main/service/src/test/resources/titania/titania-get-request-valid-example-data.json)      | [example](../../tree/main/service/src/test/resources/titania/titania-get-response-valid-example-data.json) |
+| [json schema](../tree/main/service/src/test/resources/titania/schema/titania-get-request-input.schema.json) | [json schema](../tree/main/service/src/test/resources/titania/schema/titania-get-request-output.schema.json) |
+| [example](../tree/main/service/src/test/resources/titania/titania-get-request-valid-example-data.json)      | [example](../tree/main/service/src/test/resources/titania/titania-get-response-valid-example-data.json) |
 
 Example (using local environment):
 
